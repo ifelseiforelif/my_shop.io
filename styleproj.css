@@ -1,0 +1,656 @@
+body, h1, h2, h3, p {
+  margin: 0;
+  padding: 0;
+}
+.black_line{
+    display: flex;
+    background-color: #383230;
+    height: 30px;
+    padding-left: 100px;
+    align-items: center;
+}
+.black_right{
+    margin-left: 779px;
+}
+.panel{
+    background-color: #FEFDFC;
+    height: 61px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.nav{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 81px;
+    height: 20px;
+}
+.search-cart{
+    display: flex;
+    align-items: center;
+}
+.search-cart img{
+    width: 16px;
+    height: 16px;
+    margin-left: 19px;
+}
+.luxury_text{
+    font-family: 'EB Garamond', serif;
+    font-weight: 300;
+    font-size: 48px;
+    line-height: 76.8px;
+    letter-spacing: 3.2px;
+    text-shadow: 
+        0 4px 4px rgba(0, 0, 0, 0.25),
+        0 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #F9F7F4;
+    height: 236px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main_img{
+    height: 640px;
+    overflow: hidden;
+}
+.main_img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 60%;
+}
+.unbranded{
+    height: 365px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.brands{
+    padding-left: 249px;
+    padding-right: 248px;
+    align-items: center;
+    height: 80px;
+    background-color: #F9F7F4;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
+.skincare{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    height: 640px;
+}
+.woman
+.towels{
+    width: 500px;
+}
+.woman img{
+    width: 500px;
+    height: 333px;
+    margin-left: 80px;
+    margin-top: 100px;
+}
+.towels img{
+    width: 500px;
+    height: 333px;
+    margin-right: 80px;
+    margin-top: 100px;
+}
+.text1{
+    margin-left: 80px;
+}
+.text1 pre:nth-child(1){
+    font-family: 'EB Garamond', serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    line-height: 33.6px;
+    letter-spacing: 0.7px;
+    margin: 13px;
+}
+.text1 pre:nth-child(2){
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 1.6; 
+    letter-spacing: normal;
+    color: #555555;
+    margin: 13px;
+}
+.text2 pre:nth-child(1){
+    font-family: 'EB Garamond', serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    line-height: 33.6px;
+    letter-spacing: 0.7px;
+    margin: 13px;
+}
+.text2 pre:nth-child(2){
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 1.6; 
+    letter-spacing: normal;
+    color: #555555;
+    margin: 13px;
+}
+.new{
+    display: flex;
+    flex-flow: row nowrap;
+    height: 236px;
+}
+.arrivals{
+    margin-top: 122px;
+    width: 362px;
+    margin-left: 80px;
+}
+.shop{
+    margin-top: 30px;
+}
+.shop_text{
+    width: 153px;
+    height: 42px;
+    border: solid#000000 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.new{
+    display: flex;
+    height: 523px;
+}
+
+
+
+
+
+
+.cards-jewelry{
+    margin-left: 109px;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 10px;
+}
+.jewelry-card{
+    width: 287px;
+    height: 433px;
+    border: 1px solid#E0DBD2;
+    position:relative
+}
+.jewelry-card img{
+    width: 287px;
+    height: 287px;
+}
+.jewelry-badge{
+    position: absolute;
+    top:11px;
+    left:11px;
+    background:#fff;
+    color:#000;
+    padding:1px 5px;
+    letter-spacing:0.3px;
+    z-index:2;
+}
+.jewelry-View{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 255px;
+    height: 32px;
+    border: solid #000 1px;
+    z-index:2;
+    top:255px;
+    left:15px;
+    background-color: #FFFFFF;
+    gap: 10px;
+}
+.jewelry-text{
+    margin-left: 17px;
+}
+.jewelry-price{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 176px;
+    padding-top: 13px;
+}
+
+.HIIT_top{
+    display: flex;
+    justify-content: space-between;
+}
+.discover{
+    height: 32px;
+    width: 130px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 80px;
+    margin-top: 151px;
+}
+.hiit_text{
+    margin-top: 88px;
+    margin-left: 80px;
+}
+.block_card{
+    display: flex;
+    justify-content: space-between;
+}
+.img_block img{
+    margin-left: 80px;
+    margin-top: 40px;
+    width: 500px;
+    height: 734px;
+}
+.img_cards {
+    margin-left:40px;
+    margin-top: 40px;
+    gap: 21px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+
+
+
+.img-card{
+    width: 228px;
+    height: 355px;
+    border: 1px solid#E0DBD2;
+    position:relative
+}
+.img-card img{
+    width: 228px;
+    height: 228px;
+}
+.img-badge{
+    position: absolute;
+    top:11px;
+    left:11px;
+    background:#fff;
+    color:#000;
+    padding:2px 5px;
+    letter-spacing:0.3px;
+    z-index:2;
+}
+.img-View{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 196px;
+    height: 32px;
+    border: solid #000 1px;
+    z-index:2;
+    top:196px;
+    left:15px;
+    background-color: #FFFFFF;
+    gap: 9px;
+}
+.img-text{
+    margin-left: 17px;
+}
+.img-price{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 124px;
+    padding-top: 13px;
+}
+
+
+
+
+
+
+.dashboard{
+    margin-top: 118px;
+    margin-left: 80px;
+}
+.gallery{
+    display: flex;
+    gap: 10px;
+    margin-top: 21px;
+}
+.gallery_block img{
+    width: 140px;
+    height: 187px;
+}
+.food img{
+    width: 500px;
+    height: 333px;
+    margin-left: 80px;
+    margin-top: 132px;
+}
+.bed img{
+    width: 500px;
+    height: 333px;
+    margin-right: 80px;
+    margin-top: 132px;
+}
+.atelier{
+    margin-top: 37px;
+    height: 640px;
+    background-color: #F9F7F4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.atelier_woman img{
+    height: 480px;
+    width: 480px;
+    margin-right:80px;
+}
+.atelier_text{
+    margin-left:80px;
+}
+.shop_now{
+    width: 99px;
+    height: 40px;
+    background-color: #383230;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.trending{
+    margin-top: 78px;
+    margin-left: 80px;
+}
+.trending-cards{
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 10px;
+}
+.trending-card{
+    width: 200px;
+    height: 365px;
+    border: 1px solid#E0DBD2;
+    position:relative
+}
+.trending-card img{
+    width: 200px;
+    height: 200px;
+}
+.trending-badge{
+    position: absolute;
+    top:11px;
+    left:11px;
+    background:#fff;
+    color:#000;
+    padding:2px 5px;
+    letter-spacing:0.3px;
+    z-index:2;
+}
+.Quick-View{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 168px;
+    height: 32px;
+    border: solid #000 1px;
+    z-index:2;
+    top:167px;
+    left:15px;
+    background-color: #FFFFFF;
+    gap: 9px;
+}
+.trending-text{
+    margin-left: 17px;
+}
+.trending-price{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 96px;
+    padding-top: 13px;
+}
+.value{
+    box-sizing: border-box;
+    background-color: #F9F7F4;
+    height: 683px;
+    margin-top: 79px;
+    padding-top: 78px;
+}
+.value-cards{
+    display: flex;
+    margin-left: 80px;
+}
+.value-card{
+    box-sizing: border-box;
+    width: 333px;
+    height: 435px;
+    border: solid #000 1px;
+    padding-left: 31px;
+    padding-top: 29px;
+    background-color: #FFFFFF;
+    margin-right: 20px;
+}
+.skincare{
+    height: 589px;
+}
+.dog img{
+    width: 500px;
+    height: 333px;
+    margin-left: 80px;
+    margin-top: 41px;
+}
+.skincares img{
+    width: 500px;
+    height: 333px;
+    margin-top: 41px;
+}
+.skincares{
+    margin-left: 40px;
+}
+.woman img {
+    margin-left: 80px;
+    margin-top: 100px;
+}
+
+.towels img {
+    margin-right: 80px;
+    margin-top: 100px;
+}
+
+.food img {
+    margin-left: 80px;
+    margin-top: 132px;
+}
+
+.bed img {
+    margin-right: 80px;
+    margin-top: 132px;
+}
+
+
+
+.like-cards{
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 10px;
+}
+.like-card{
+    width: 202px;
+    height: 372px;
+    border: 1px solid#E0DBD2;
+    position:relative
+}
+.like-card img{
+    width: 200px;
+    height: 200px;
+}
+.like-badge{
+    position: absolute;
+    top:11px;
+    left:11px;
+    background:#817A70;
+    color:#ffffff;
+    padding:2px 5px;
+    letter-spacing:0.3px;
+    z-index:2;
+}
+.like-View{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 168px;
+    height: 32px;
+    border: solid #000 1px;
+    z-index:2;
+    top:168px;
+    left:15px;
+    background-color: #FFFFFF;
+    gap: 9px;
+}
+.like-text{
+    margin-left: 17px;
+}
+.like-price{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 89px;
+    padding-top: 13px;
+}
+.like{
+    margin-left: 80px;
+    margin-bottom: 80px;
+}
+.press{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.press{
+    margin-top: 80px;
+    height: 458px;
+    overflow-x: hidden;
+}
+.central-text img{
+    width: 300px;
+    height: 40px; 
+    margin-top: 62px;
+    margin-left: 212px;
+}
+
+.commitment{
+    box-sizing: border-box;
+    background-color: #F9F7F4;
+    height: 394px;
+    padding-top: 78px;
+}
+
+.blanket img{
+    width: 100%;
+    height: 460px;
+}
+.materials-info{
+    display: flex;
+    box-sizing: border-box;
+    height: 290px;
+    padding-left: 80px;
+    padding-top: 118px;
+    padding-right: 72px;
+    justify-content: space-between;
+    background-color: #FEFDFC;
+}
+.materials-text p:nth-child(1){
+    font-family: EB Garamond;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    overflow: hidden;
+}
+.materials-text p:nth-child(2){
+    margin-top: 10px;
+    font-family: EB Garamond;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    color: #817A70;
+    line-height: 24px;
+    letter-spacing: 0%;
+    overflow: hidden;
+}
+.stay-intouch{
+    height: 564px;
+    box-sizing: border-box;
+    background-color: #383230;
+    padding-top: 80px;
+    padding-left: 80px;
+}
+.info{
+    display: flex;
+}
+.submit{
+    display: flex;
+}
+.submit-enter{
+    border: 1px solid#8C8C8C;
+    border-radius: 5px;
+    width: 239px;
+    height: 48px;
+}
+.submit-button{
+    background-color: #FFFFFF;
+    width: 77px;
+    height: 48px;
+    margin-left: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.info-text{
+    width: 560px;
+    height: 240px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 156px;
+}
+.contact{
+    display: flex;
+    margin-top: 205px;
+}
+.contact-left img{
+    width: 15px;
+    height: 15px;
+    margin-left: 24px;
+}
+.contact-right{
+    margin-left: 395px;
+}
+.contact-left{
+    display: flex;
+    align-items: center;
+}
+.contact-right img{
+    width: 20px;
+    height: 20px;
+    margin-right: 20px;
+}
